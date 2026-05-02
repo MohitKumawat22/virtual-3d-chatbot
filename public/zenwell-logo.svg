@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#0ea793"/>
+  <g transform="translate(256,256)">
+    <!-- Zen circle (enso) -->
+    <circle cx="0" cy="0" r="140" stroke="white" stroke-width="36" fill="none" stroke-linecap="round" stroke-dasharray="780 100"/>
+    <!-- Leaf/wellness symbol -->
+    <path d="M-20,-60 Q0,-120 40,-80 Q80,-40 20,0 Q40,-40 -20,-60Z" fill="white" opacity="0.9"/>
+    <!-- Small dot for zen -->
+    <circle cx="0" cy="30" r="18" fill="white"/>
+  </g>
+</svg>
